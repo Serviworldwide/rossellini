@@ -99,7 +99,7 @@ function asset_url($path)
         "email": "<?php echo $restaurant['email']; ?>",
         "priceRange": "$$",
         "servesCuisine": ["Italian", "Pizza", "Pasta", "Seafood"],
-        "acceptsReservations": "https://www.yelp.com/reservations/rossellinis-daytona-beach-2/?from_reserve_now=1",
+        "acceptsReservations": true,
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "<?php echo $restaurant['address']['street']; ?>",
@@ -195,7 +195,7 @@ function asset_url($path)
                 "name": "Does Rossellini's Italian Cuisine accept reservations?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, Rossellini's Italian Cuisine accepts reservations. You can book a table or join the waitlist online through Yelp Reservations directly from our website, or reserve at https://www.yelp.com/reservations/rossellinis-daytona-beach-2/."
+                    "text": "Yes, Rossellini's Italian Cuisine accepts reservations. Call (386) 253-8333 to book a table. Walk-ins are always welcome."
                 }
             },
             {
@@ -364,9 +364,6 @@ function asset_url($path)
     <!-- About Section -->
     <?php include 'sections/about.php'; ?>
 
-    <!-- Reservations & Waitlist Section -->
-    <?php include 'sections/reservations.php'; ?>
-
     <!-- Hidden FAQ Section for Search Engines (Not Displayed) -->
     <div style="display: none;" itemscope itemtype="https://schema.org/FAQPage">
         <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -396,7 +393,7 @@ function asset_url($path)
         <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
             <h3 itemprop="name">Does Rossellini's Italian Cuisine accept reservations?</h3>
             <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Yes, Rossellini's Italian Cuisine accepts reservations. You can book a table or join the waitlist online through Yelp Reservations directly from our website, or reserve at https://www.yelp.com/reservations/rossellinis-daytona-beach-2/.</p>
+                <p itemprop="text">Yes, Rossellini's Italian Cuisine accepts reservations. Call (386) 253-8333 to book a table. Walk-ins are always welcome.</p>
             </div>
         </div>
         <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">

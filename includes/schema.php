@@ -10,7 +10,7 @@
     "email": "<?php echo $restaurant['email']; ?>",
     "priceRange": "$$",
     "servesCuisine": ["Italian", "Pizza", "Pasta", "Seafood"],
-    "acceptsReservations": "https://www.yelp.com/reservations/rossellinis-daytona-beach-2/?from_reserve_now=1",
+    "acceptsReservations": true,
     "address": {
         "@type": "PostalAddress",
         "streetAddress": "<?php echo $restaurant['address']['street']; ?>",
