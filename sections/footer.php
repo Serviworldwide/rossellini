@@ -17,7 +17,7 @@
                 <ul class="footer-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="https://ser.vi/rossellinis/viewmenu?source=website&amp;campaign=viewmenu" target="_blank" rel="noopener noreferrer">Menu</a></li>
                     <li><a href="#location">Location</a></li>
                 </ul>
             </div>
