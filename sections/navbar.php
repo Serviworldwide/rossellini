@@ -17,7 +17,7 @@
                     <a class="nav-link" href="#about">About</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#menu">Menu</a>
+                    <a class="nav-link" href="https://ser.vi/rossellinis/seat/viewmenu?sa=2391" target="_blank" rel="noopener noreferrer">Menu</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="#location">Location</a>
