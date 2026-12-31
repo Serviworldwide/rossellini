@@ -24,7 +24,7 @@
                 <p><?php echo $restaurant['address']['street']; ?><br>
                     <?php echo $restaurant['address']['city']; ?>, <?php echo $restaurant['address']['state']; ?>
                     <?php echo $restaurant['address']['zip']; ?></p>
-                <a href="https://www.google.com/maps?sca_esv=22c7c7a659e0beaf&gs_lp=Egxnd3Mtd2l6LXNlcnAiEW5ld3JpdmVyZGFsZWRlbGkgKgIIATIHEAAYgAQYDTIGEAAYHhgNMgYQABgeGA0yCBAAGAgYHhgNMggQABgIGB4YDTIIEAAYCBgeGA0yCBAAGAgYHhgNMggQABgIGB4YDTILEAAYgAQYigUYhgMyBRAAGO8FSNEgUIgGWIgGcAJ4AZABAJgBZ6ABZ6oBAzAuMbgBAcgBAPgBAZgCA6ACbsICChAAGEcY1gQYsAOYAwDiAwUSATEgQIgGAZAGCJIHAzIuMaAHwQayBwMwLjG4B2nCBwMxLjLIBwQ&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KSHQzfS788KJMZKdHohvEn7-&daddr=452+W+238th+St,+Daytona Beach,+NY+32118,+United+States"
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=136%20S%20Atlantic%20Ave%2C%20Daytona%20Beach%2C%20FL%2032118"
                     class="bento-link" target="_blank" rel="noopener">
                     Get Directions <i class="bi bi-arrow-right ms-1"></i>
                 </a>
