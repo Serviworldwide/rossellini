@@ -46,10 +46,9 @@ function asset_url($path)
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary Meta Tags -->
-    <title>Rossellini's Italian Cuisine | Best Italian Restaurant Daytona Beach | Order Now</title>
-    <meta name="title" content="Rossellini's Italian Cuisine | Best Italian Restaurant Daytona Beach | Order Now">
-    <meta name="description"
-        content="Daytona Beach's top-rated Italian restaurant. Fresh pasta, pizza, seafood. Fast pickup & delivery in 32118. Order online!">
+    <title>Italian Restaurant in Daytona Beach, FL | Rossellini’s</title>
+    <meta name="title" content="Italian Restaurant in Daytona Beach, FL | Rossellini’s">
+    <meta name="description" content="Join us at Rossellini’s in Daytona Beach for seafood pasta, pizza and family-style Italian dinners near the beach. View the menu or call to reserve a table.">
 
     <!-- Primary keywords + local pack boosters -->
     <meta name="keywords"
@@ -62,11 +61,10 @@ function asset_url($path)
     <link rel="alternate" type="text/plain" href="https://rossellinisrestaurantfl.com/llms.txt" title="LLMs.txt - AI Model Information">
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="restaurant">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://rossellinisrestaurantfl.com/">
-    <meta property="og:title" content="Rossellini's Italian Cuisine | Best Italian Restaurant in Daytona Beach | Order Now">
-    <meta property="og:description"
-        content="Fresh, fast, Italian restaurant in Daytona Beach. Daily-made ingredients, premium quality. Order online for pickup & delivery!">
+    <meta property="og:title" content="Italian Restaurant in Daytona Beach, FL | Rossellini’s">
+    <meta property="og:description" content="Join us at Rossellini’s in Daytona Beach for seafood pasta, pizza and family-style Italian dinners near the beach. View the menu or call to reserve a table.">
     <meta property="og:image"
         content="https://rossellinisrestaurantfl.com/assets/images/og-image1.webp">
     <meta property="og:image:width" content="1200">
@@ -80,9 +78,8 @@ function asset_url($path)
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://rossellinisrestaurantfl.com/">
-    <meta property="twitter:title" content="Rossellini's Italian Cuisine | Best Italian Restaurant in Daytona Beach | Order Now">
-    <meta property="twitter:description"
-        content="Fresh, fast, Italian restaurant in Daytona Beach. Daily-made ingredients, premium quality. Order online now!">
+    <meta property="twitter:title" content="Italian Restaurant in Daytona Beach, FL | Rossellini’s">
+    <meta property="twitter:description" content="Join us at Rossellini’s in Daytona Beach for seafood pasta, pizza and family-style Italian dinners near the beach. View the menu or call to reserve a table.">
     <meta property="twitter:image" content="https://rossellinisrestaurantfl.com/assets/images/og-image1.webp">
     <meta property="twitter:image:alt" content="Rossellini's Italian Cuisine - Authentic Italian Restaurant in Daytona Beach, FL">
     
