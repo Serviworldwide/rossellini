@@ -17,7 +17,7 @@
                 <ul class="footer-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="https://ser.vi/rossellinis/viewmenu?source=website&amp;campaign=viewmenu" target="_blank" rel="noopener noreferrer">Menu</a></li>
+                    <li><a href="/menu/">Menu</a></li>
                     <li><a href="#location">Location</a></li>
                 </ul>
             </div>
@@ -150,6 +150,7 @@
                         <span><?php echo $restaurant['hours']['monday']; ?></span>
                     </li>
                 </ul>
+                <a class="btn btn-outline-light mt-3 me-2" href="/menu/">View the Menu</a>
                 <a href="<?php echo $restaurant['orderLink']; ?>" class="btn btn-primary mt-3" target="_blank" rel="noopener">
                     Order Online Now
                 </a>

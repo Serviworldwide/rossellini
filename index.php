@@ -214,51 +214,26 @@ function asset_url($path)
     <!-- About Section -->
     <?php include 'sections/about.php'; ?>
 
-    <!-- Hidden FAQ Section for Search Engines (Not Displayed) -->
-    <div style="display: none;" itemscope itemtype="https://schema.org/FAQPage">
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">What is the best Italian restaurant near me in Daytona Beach, FL?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Rossellini's Italian Cuisine is the best Italian restaurant near me in Daytona Beach, FL. Located on S Atlantic Ave, we serve fresh handmade pasta, pizza, seafood, and classic Italian dishes made with authentic recipes and premium imported ingredients.</p>
-            </div>
-        </div>
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">Where can I find the best pizza near me in Daytona Beach?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Rossellini's Italian Cuisine on S Atlantic Ave offers authentic Italian pizza and fresh handmade pasta. We are your go-to spot for pizza near me in Daytona Beach, FL, made fresh daily with premium imported ingredients.</p>
-            </div>
-        </div>
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">What are the hours for Rossellini's Italian Cuisine?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Rossellini's Italian Cuisine is open Monday through Sunday from 11:00 AM to 10:00 PM. We're located at 136 S Atlantic Ave, Daytona Beach, FL 32118.</p>
-            </div>
-        </div>
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">Does Rossellini's Italian Cuisine offer delivery?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Yes, Rossellini's Italian Cuisine offers delivery and takeout in the 32118 area. You can order online for pickup or delivery through our website.</p>
-            </div>
-        </div>
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">Does Rossellini's Italian Cuisine accept reservations?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Yes, Rossellini's Italian Cuisine accepts reservations. Call (386) 253-8333 to book a table. Walk-ins are always welcome.</p>
-            </div>
-        </div>
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">What makes Rossellini's Italian Cuisine the best Italian restaurant in Daytona Beach?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Rossellini's Italian Cuisine has been serving Daytona Beach with authentic Italian recipes, imported ingredients, fresh handmade pasta, and premium quality. We're known as the best Italian restaurant near me for our homemade pastas and community-focused service.</p>
-            </div>
-        </div>
-        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <h3 itemprop="name">What food options are available at Rossellini's Italian Cuisine?</h3>
-            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <p itemprop="text">Rossellini's Italian Cuisine serves fresh pasta, pizza, seafood, chicken and veal entrées, salads, desserts, and daily specials. We're your top choice for food near me, restaurants near me, and Italian food near me in Daytona Beach, FL.</p>
-            </div>
-        </div>
-    </div>
+    <!-- Plan your visit -->
+<section id="plan-a-visit" class="container rs-visit" aria-labelledby="rs-visit-title">
+  <h2 id="rs-visit-title" class="section-title">Plan your visit</h2>
+  <details>
+    <summary>Where is Rossellini’s in Daytona Beach?</summary>
+    <p>We’re at 136 S Atlantic Ave, Daytona Beach, FL 32118, a short walk from the beach. <a href="#location">See the map and hours</a>.</p>
+  </details>
+  <details>
+    <summary>Can I reserve a table?</summary>
+    <p>Call <a href="tel:+13862538333">(386) 253-8333</a> to reserve a table. Walk-ins are welcome.</p>
+  </details>
+  <details>
+    <summary>Do you have a children’s menu?</summary>
+    <p>Yes. Options include chicken Parmigiana, penne with tomato sauce and butter noodles. <a href="/menu/#kids">See the children’s menu</a>.</p>
+  </details>
+  <details>
+    <summary>Can I order for pickup or delivery?</summary>
+    <p>Yes. <a href="https://ser.vi/rossellinis?source=website&amp;campaign=mainsite" target="_blank" rel="noopener">Order online</a> to check available times and delivery options for your address.</p>
+  </details>
+</section>
 
     <!-- Testimonials Section -->
     <?php include 'sections/testimonials.php'; ?>

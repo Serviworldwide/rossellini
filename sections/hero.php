@@ -3,23 +3,16 @@
     <div class="container h-100">
         <div class="row h-100 align-items-center">
             <div class="col-lg-10 col-xl-8 mx-auto text-center hero-content">
-                <span class="hero-badge">
-                    <i class="bi bi-star-fill"></i>
-                    <?php echo $hero['badge']; ?>
-                </span>
-                <h1 class="hero-title"><?php echo $hero['title']; ?></h1>
-                <p class="hero-subtitle"><?php echo $hero['subtitle']; ?></p>
-                <p class="hero-description"><?php echo $hero['description']; ?></p>
-                <span class="visually-hidden"><?php echo $hero['seoText']; ?></span>
-                <div class="hero-buttons">
-                    <a href="<?php echo $restaurant['orderLink']; ?>" class="btn btn-primary btn-lg" target="_blank" rel="noopener">
-                        <?php echo $hero['ctaText']; ?>
-                    </a>
+                <span class="hero-badge">136 South Atlantic Avenue</span>
+                <h1 class="hero-title">Rossellini’s Italian Restaurant in Daytona Beach</h1>
+                <p class="hero-description">Come in from the beach for seafood pasta, pizza to share or a family-style Italian dinner for four.</p>
+                <div class="hero-buttons rs-actions">
+                  <a class="btn btn-primary btn-lg rs-menu" href="/menu/">View the Menu</a>
+                  <a class="btn btn-lg rs-call" href="tel:+13862538333">Call to Reserve</a>
+                  <a class="btn btn-lg rs-order" href="https://ser.vi/rossellinis?source=website&amp;campaign=mainsite" target="_blank" rel="noopener">Order Online</a>
                 </div>
                 <ul class="hero-chips">
-                    <?php foreach ($hero['chips'] as $chip): ?>
-                        <li><?php echo $chip; ?></li>
-                    <?php endforeach; ?>
+                  <li>Dine-in</li><li>Takeout</li><li>Delivery</li>
                 </ul>
             </div>
         </div>

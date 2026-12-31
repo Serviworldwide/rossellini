@@ -3,7 +3,7 @@
     <div class="container">
         <div class="section-header">
             <h2 class="section-title"><?php echo $config['locations']['title']; ?></h2>
-            <p class="section-subtitle"><?php echo $config['locations']['subtitle']; ?></p>
+            <p class="section-subtitle">Find us on South Atlantic Avenue, a short walk from the beach.</p>
         </div>
 
         <!-- Bento Box Grid -->
