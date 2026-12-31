@@ -207,7 +207,7 @@ async function fetchLocationData() {
 }
 
 // Export functions for external use
-window.NewRiverDeli = {
+window.Rossellinis = {
     fetchReviews,
     fetchLocationData,
     renderReviews
