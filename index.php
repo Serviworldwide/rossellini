@@ -83,182 +83,35 @@ function asset_url($path)
     <meta property="twitter:image" content="https://rossellinisrestaurantfl.com/assets/images/og-image1.webp">
     <meta property="twitter:image:alt" content="Rossellini's Italian Cuisine - Authentic Italian Restaurant in Daytona Beach, FL">
     
-    <!-- Local Business Schema Markup -->
+    <!-- Restaurant Schema -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Restaurant",
-        "@id": "https://rossellinisrestaurantfl.com/",
-        "name": "Rossellini's Italian Cuisine",
-        "image": "https://rossellinisrestaurantfl.com/assets/images/logo.png",
-        "url": "https://rossellinisrestaurantfl.com/",
-        "telephone": "<?php echo $restaurant['phone']; ?>",
-        "email": "<?php echo $restaurant['email']; ?>",
-        "priceRange": "$$",
-        "servesCuisine": ["Italian", "Pizza", "Pasta", "Seafood"],
-        "acceptsReservations": true,
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "<?php echo $restaurant['address']['street']; ?>",
-            "addressLocality": "<?php echo $restaurant['address']['city']; ?>",
-            "addressRegion": "<?php echo $restaurant['address']['state']; ?>",
-            "postalCode": "<?php echo $restaurant['address']['zip']; ?>",
-            "addressCountry": "US"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": <?php echo $restaurant['geo']['latitude']; ?>,
-            "longitude": <?php echo $restaurant['geo']['longitude']; ?>
-        },
-        "openingHoursSpecification": [
-            <?php
-            $daysMap = [
-                'monday' => 'Monday',
-                'tuesday' => 'Tuesday',
-                'wednesday' => 'Wednesday',
-                'thursday' => 'Thursday',
-                'friday' => 'Friday',
-                'saturday' => 'Saturday',
-                'sunday' => 'Sunday'
-            ];
-            $hoursArray = [];
-            foreach ($restaurant['hours'] as $day => $hours) {
-                $times = explode(' - ', $hours);
-                $hoursArray[] = json_encode([
-                    "@type" => "OpeningHoursSpecification",
-                    "dayOfWeek" => $daysMap[$day],
-                    "opens" => date('H:i', strtotime($times[0])),
-                    "closes" => date('H:i', strtotime($times[1]))
-                ], JSON_UNESCAPED_SLASHES);
-            }
-            echo implode(',', $hoursArray);
-            ?>
-        ],
-        "sameAs": [
-            "<?php echo $restaurant['social']['Google']; ?>",
-            "<?php echo $restaurant['social']['yelp']; ?>"
-        ],
-        "menu": "https://rossellinisrestaurantfl.com/#menu",
-        "datePublished": "<?php echo $publishedDate; ?>",
-        "dateModified": "<?php echo $modifiedDate; ?>",
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.7",
-            "reviewCount": "150"
-        }
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "@id": "https://rossellinisrestaurantfl.com/",
+      "name": "Rossellini's Italian Cuisine",
+      "url": "https://rossellinisrestaurantfl.com/",
+      "telephone": "+1-386-253-8333",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "136 S Atlantic Ave",
+        "addressLocality": "Daytona Beach",
+        "addressRegion": "FL",
+        "postalCode": "32118",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": <?php echo $restaurant['geo']['latitude']; ?>,
+        "longitude": <?php echo $restaurant['geo']['longitude']; ?>
+      },
+      "servesCuisine": "Italian",
+      "acceptsReservations": true,
+      "menu": "https://rossellinisrestaurantfl.com/menu/",
+      "logo": "https://rossellinisrestaurantfl.com/assets/images/logo.png"
     }
     </script>
 
-    <!-- FAQ Schema for Featured Snippets -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is the best Italian restaurant near me in Daytona Beach, FL?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Rossellini's Italian Cuisine is the best Italian restaurant near me in Daytona Beach, FL. Located on S Atlantic Ave, we serve fresh handmade pasta, pizza, seafood, and classic Italian dishes made with authentic recipes and premium imported ingredients."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Where can I find the best pizza near me in Daytona Beach?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Rossellini's Italian Cuisine on S Atlantic Ave offers authentic Italian pizza and fresh handmade pasta. We are your go-to spot for pizza near me in Daytona Beach, FL, made fresh daily with premium imported ingredients."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What are the hours for Rossellini's Italian Cuisine?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Rossellini's Italian Cuisine is open Monday through Sunday from 11:00 AM to 10:00 PM. We're located at 136 S Atlantic Ave, Daytona Beach, FL 32118."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does Rossellini's Italian Cuisine offer delivery?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, Rossellini's Italian Cuisine offers delivery and takeout in the 32118 area. You can order online for pickup or delivery through our website."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does Rossellini's Italian Cuisine accept reservations?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, Rossellini's Italian Cuisine accepts reservations. Call (386) 253-8333 to book a table. Walk-ins are always welcome."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What makes Rossellini's Italian Cuisine the best Italian restaurant in Daytona Beach?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Rossellini's Italian Cuisine has been serving Daytona Beach with authentic Italian recipes, imported ingredients, fresh handmade pasta, and premium quality. We're known as the best Italian restaurant near me for our homemade pastas and community-focused service."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What food options are available at Rossellini's Italian Cuisine?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Rossellini's Italian Cuisine serves fresh pasta, pizza, seafood, chicken and veal entrées, salads, desserts, and daily specials. We're your top choice for food near me, restaurants near me, and Italian food near me in Daytona Beach, FL."
-                }
-            }
-        ]
-    }
-    </script>
-
-    <!-- Article Schema for Featured Snippets -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Rossellini's Italian Cuisine - Best Italian Restaurant Near Me in Daytona Beach, FL",
-        "description": "Best Italian restaurant near me in Daytona Beach, FL! Located on S Atlantic Ave, serving fresh pasta, pizza, seafood, and classic Italian dishes. Food near me, restaurants near me, Italian food near me.",
-        "image": "https://rossellinisrestaurantfl.com/assets/images/og-image1.webp",
-        "author": {
-            "@type": "Organization",
-            "name": "Rossellini's Italian Cuisine"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Rossellini's Italian Cuisine",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://rossellinisrestaurantfl.com/assets/images/logo.png"
-            }
-        },
-        "datePublished": "<?php echo $publishedDate; ?>",
-        "dateModified": "<?php echo $modifiedDate; ?>",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://rossellinisrestaurantfl.com/"
-        }
-    }
-    </script>
-
-    <!-- Breadcrumb Schema -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://rossellinisrestaurantfl.com/"
-            }
-        ]
-    }
-    </script>
 
     <!-- Geo tags for Google's AI/local pack -->
     <meta name="geo.position" content="<?php echo $restaurant['geo']['latitude']; ?>;<?php echo $restaurant['geo']['longitude']; ?>">
